@@ -1,5 +1,7 @@
 # statdrift
 
+> **Status: Archived / Superseded.** Superseded by [statcensus](https://github.com/h-a-forster/statcensus), which merges `certtables`, `strdcheck`, and `statdrift` into one living runner.
+
 Do p-values and estimates change when you upgrade SciPy or statsmodels, and do the release
 notes say so? statdrift runs a frozen battery of 2,231 statistical calls under SciPy 1.9 to
 1.18 and statsmodels 0.13.5 to 0.15.0 in pinned environments, and diffs adjacent releases.
